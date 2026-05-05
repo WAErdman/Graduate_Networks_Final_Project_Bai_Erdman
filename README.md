@@ -2,6 +2,8 @@
 
 Short commands assume you are in this folder and have a suitable Python 3 environment (with dependencies such as scikit-learn, pandas, scapy; the LSTM also needs PyTorch).
 
+Two folders must be created with data: AI/ containing all AI .pcaps, and NORMAL/ containing all non-AI .pcaps. A link to the data can be found in the paper. Size of the data exceeded what could be pushed to this repository.
+
 Tabular models need `MLP-RF/data/network_data.csv`. If it is missing, build it once from the PCAPs under `AI/` and `NORMAL/`:
 
 `cd MLP-RF && python feature_extractor.py`
