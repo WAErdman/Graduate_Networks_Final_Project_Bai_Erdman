@@ -1,0 +1,11 @@
+# 5-fold stratified CV on the TRAIN split only (same [TRAIN] filenames as MLP-RF/train_test_split.txt).
+# The 30%% test holdout is NOT used in any CV fold.
+# StratifiedKFold shuffle random_state=42
+
+fold_1: 0.869565
+fold_2: 0.913043
+fold_3: 0.782609
+fold_4: 0.782609
+fold_5: 0.863636
+mean: 0.842292
+std: 0.051632

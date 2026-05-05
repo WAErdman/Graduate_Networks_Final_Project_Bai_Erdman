@@ -1,0 +1,42 @@
+{
+  "description": "Tabular MLP + RF on network_data.csv (final_paper_models/MLP-RF only).",
+  "label_encoding": {
+    "Normal": 0,
+    "AI": 1
+  },
+  "positive_class_index": 1,
+  "feature_columns": [
+    "mean_len",
+    "std_len",
+    "avg_iat",
+    "std_iat",
+    "bit_rate",
+    "duration",
+    "download_cv",
+    "session_avg_iat",
+    "dominant_flow_byte_ratio"
+  ],
+  "random_state": 42,
+  "test_size": 0.3,
+  "artifacts": {
+    "network_data_csv": "data/network_data.csv",
+    "dominant_flows_csv": "data/dominant_flows.csv",
+    "mlp": "mlp.joblib",
+    "rf": "rf.joblib",
+    "mlp_scaler": "mlp_scaler.joblib",
+    "train_test_split_txt": "train_test_split.txt",
+    "results_plots_png": "results/training_plots.png",
+    "infer_script": "infer.py"
+  },
+  "inference": {
+    "mlp": {
+      "inputs": "raw feature vector in feature_columns order",
+      "preprocess": "X_scaled = mlp_scaler.transform(X_raw.reshape(1, -1))",
+      "outputs": "predict_proba[:, 1] is P(AI)"
+    },
+    "rf": {
+      "inputs": "raw feature vector (same order), no scaler",
+      "outputs": "predict_proba[:, 1] is P(AI)"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "dominant_flows_source": "MLP-RF/data/dominant_flows.csv (read-only)",
+  "split_source": "MLP-RF/train_test_split.txt (read-only)",
+  "network_data_rows_used": 164,
+  "n_feat": 27,
+  "hidden": 64,
+  "layers": 1,
+  "max_seq": 512,
+  "seq_window": "middle",
+  "pooling": "meanmax",
+  "arch": "LSTMClassifierMeanMax",
+  "cv_mean_accuracy_train_70pct_only": 0.842292490118577,
+  "cv_std_accuracy_train_70pct_only": 0.05163211317883928,
+  "test_accuracy_30pct_holdout_mlp_rf_split": 0.84,
+  "train_rows_for_cv_and_final_train": 114,
+  "test_rows": 50,
+  "confidence": "lstm_p_ai = sigmoid(logit) = P(AI)"
+}

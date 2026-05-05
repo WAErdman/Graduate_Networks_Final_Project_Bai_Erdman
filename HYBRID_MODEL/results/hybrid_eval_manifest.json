@@ -1,0 +1,17 @@
+{
+  "n_test": 50,
+  "uncertain_count": 24,
+  "lstm_p_band_exclusive": [
+    0.15,
+    0.85
+  ],
+  "accuracy_mlp": 0.9,
+  "accuracy_rf": 0.86,
+  "accuracy_lstm": 0.84,
+  "accuracy_hybrid": 0.94,
+  "sources": {
+    "mlp_inference_csv": "/home/werdman/llm-traffic-lstm/final_paper_models/MLP-RF/results/inference_test.csv",
+    "lstm_inference_csv": "/home/werdman/llm-traffic-lstm/final_paper_models/LSTM/results/inference_test.csv",
+    "labels_test_split": "/home/werdman/llm-traffic-lstm/final_paper_models/MLP-RF/train_test_split.txt"
+  }
+}
